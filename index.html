@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Best Friend 💙</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#000000,#001f3f, #003366);
+min-height:100vh;
+display:flex;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.container{
+padding:30px;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+h1{
+font-size:80px;
+color:#bac8d7;
+text-shadow:
+0 0 5px #4da6ff,
+0 0 10px #4da6ff,
+0 0 20px #4da6ff;
+}
+
+p{
+font-size:24px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:#4da6ff;
+border:none;
+border-radius:30px;
+cursor:pointer;
+transition:transform 0.3s;
+box-shadow:0 0 20px #4da6ff;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 40px #77b8fa;
+}
+
+#home{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:80px;
+width:100%;
+}
+
+.left-content{
+text-align:left;
+max-width:500px;
+}
+
+.hero-image{
+width:320px;
+height:auto;
+animation:floatImage 3s ease-in-out infinite;
+
+filter:drop-shadow(0 0 10px #4da6ff)
+       drop-shadow(0 0 20px #4da6ff)
+       drop-shadow(0 0 30px #4da6ff);
+}
+
+
+@keyframes floatImage{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-15px);
+}
+100%{
+transform:translateY(0px);
+}
+}
+
+.stars span{
+position:fixed;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+opacity:0.7;
+box-shadow:0 0 5px white;
+}
+
+.stars span:nth-child(1){
+top:10%;
+left:15%;
+}
+
+.stars span:nth-child(2){
+top:20%;
+left:80%;
+}
+
+.stars span:nth-child(3){
+top:40%;
+left:25%;
+}
+
+.stars span:nth-child(4){
+top:70%;
+left:90%;
+}
+
+.stars span:nth-child(5){
+top:80%;
+left:10%;
+}
+
+.stars span:nth-child(6){
+top:15%;
+left:55%;
+}
+
+.stars span:nth-child(7){
+top:50%;
+left:75%;
+}
+
+.stars span:nth-child(8){
+top:60%;
+left:5%;
+}
+
+.stars span:nth-child(9){
+top:30%;
+left:45%;
+}
+
+.stars span:nth-child(10){
+top:85%;
+left:60%;
+}
+
+.flork-image{
+width:220px;
+height:auto;
+margin-top:20px;
+margin-bottom:20px;
+}
+
+.tara-image{
+width:300px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 25px rgba(77,166,255,0.5);
+margin-top:20px;
+}
+
+.page3-video{
+width:200px;
+height:355px;
+object-fit:cover;
+border-radius:20px;
+margin-top:20px;
+margin-bottom:20px;
+box-shadow:0 0 20px rgba(77,166,255,0.4);
+}
+
+.signature{
+margin-top:40px;
+text-align:right;
+font-size:16px;
+color:#9ecfff;
+font-style:italic;
+padding-right:20px;
+}
+
+@media (max-width: 768px){
+
+#home{
+flex-direction:column;
+gap:30px;
+}
+
+.left-content{
+margin-left:0;
+text-align:center;
+}
+
+.hero-image{
+width:220px;
+margin-right:0;
+}
+
+h1{
+font-size:50px;
+}
+
+p{
+font-size:18px;
+}
+
+button{
+font-size:16px;
+padding:12px 24px;
+}
+
+.page3-video{
+width:180px;
+height:320px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="home">
+
+<div class="left-content">
+
+<h1>Happy Birthday 
+    Tara🥳🎀 </h1>
+
+<p>✨A little surprise made specially for 
+you ✨</p>
+
+<button onclick="showMessage()">
+click me 🎀
+</button>
+
+</div>
+
+<img src="cake.png.png" class="hero-image">
+
+</div>
+
+<div id="message" style="display:none;">
+
+<h1>💙🧿</h1>
+
+<h2>Happy Birthday to my favourite friend🥳😍
+    
+    Wishing you a day as wonderfull and beautiful as you are🥰🙈 
+    
+    I hope this year brings you lots of happiness,love,
+    
+    good health and success you deserve✨💙</h2>
+
+<img src="flork.png.png" class="flork-image">
+
+<br><br>
+
+<button onclick="showPage3()">
+click me for more 🎀
+</button>
+
+</div>
+
+<div id="page3" style="display:none;">
+
+<h1>From the core of my heart ❤️</h1>
+
+<p>
+You're my favourite friend ✨
+I really really love you so much 👀💙
+I hope you have the best birthday ever 🎂🎉
+You are the best friend in my life 💙✨ 
+I'm so grateful to have you as my best friend 😁💕
+Remember that I'm always here for you, no matter what ✌🏻😎
+You deserve all the happiness in the world 🌏💞
+I hope this year brings you everything you wish for 🎁💙
+I pray this year heals everything that hurt you in the past 🙏🏻
+I just want this birthday to be the beginning of your most beautiful chapter 📖✨
+
+</p>
+
+<video class="page3-video" controls>
+    <source src="page3video.mp4.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<br><br>
+
+<button onclick="showPage4()">
+wanna see more 👀
+</button>
+
+</div>
+
+<div id="page4" style="display:none;">
+
+<h1>SURPRISE 🥳🎉</h1>
+
+<p>
+Many more happy returns of the day 🥰🎀
+</p>
+
+<img src="tara.png.jpeg" class="tara-image">
+
+<p>
+    The only picture we both are togeather ☺️
+</p>
+
+<img src="snap.png.png" class="snap-image">
+
+<p class="signature">
+— Crafted specially for you by Pranav 🥰💙
+</p>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+document.getElementById("home").style.display="none";
+
+document.getElementById("message").style.display="block";
+
+}
+
+function showPage3() {
+    document.getElementById("message").style.display="none";
+    document.getElementById("page3").style.display="block";
+}
+
+function showPage4(){
+
+document.getElementById("page3").style.display="none";
+
+document.getElementById("page4").style.display="block";
+
+}
+
+</script>
+
+<div class="stars">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+</body>
+</html>
